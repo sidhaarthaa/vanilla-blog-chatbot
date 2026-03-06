@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="view-transition" content="same-origin" />
+    <title>Blog | Sai Karthik</title>
+    <meta
+      name="description"
+      content="Software, Tech, How To guides, and Product Updates."
+    />
+    <meta name="chatbot-sheets-webhook" content="PASTE_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="blog">
+    <header class="glass-nav-wrap">
+      <nav class="glass-nav liquid-nav" aria-label="Primary">
+        <div class="nav-left">
+          <a class="brand-pill haptic-target" href="./index.html">SK</a>
+        </div>
+        <div class="nav-right">
+          <p class="ist-time" aria-live="polite">00:00:00 IST</p>
+          <a class="contact-pill haptic-target" href="#contact">Get in Touch</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-shell">
+      <section class="blog-index">
+        <div class="blog-index-hero">
+          <h1>Blog</h1>
+        </div>
+        <div class="blog-grid" id="blogGrid"></div>
+        <nav class="pagination" id="pagination" aria-label="Blog pages"></nav>
+      </section>
+    </main>
+
+    <footer class="contact-footer" id="contact">
+      <div class="contact-inner main-shell">
+        <h2>Get in Touch</h2>
+        <p>For collaborations, product consulting, or editorial requests.</p>
+        <a class="contact-link haptic-target" href="mailto:sai.karthik@example.com">sai.karthik@example.com</a>
+        <p class="footer-meta">All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

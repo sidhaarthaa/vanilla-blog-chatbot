@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Best Upwork alternatives: Top 12 freelance platforms for 2026">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="55%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g)" rx="28"/>
+  <circle cx="1040" cy="110" r="110" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="120" cy="620" r="160" fill="rgba(0,0,0,0.25)"/>
+  <rect x="80" y="78" width="220" height="42" rx="21" fill="rgba(255,255,255,0.16)"/>
+  <text x="190" y="106" text-anchor="middle" fill="rgba(255,255,255,0.92)" font-size="24" font-family="SF Pro Display, Arial, sans-serif" font-weight="600">Sai Karthik</text>
+  <text x="84" y="510" fill="white" font-size="74" font-family="SF Pro Display, Arial, sans-serif" font-weight="700">Best Upwork alternatives: Top 12 freelance platforms for 2026</text>
+</svg>
